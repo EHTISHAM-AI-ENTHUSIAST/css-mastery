@@ -1,0 +1,18 @@
+span{
+    font-family: 'Segoe UI';
+    background-color: palevioletred;
+    border:3px solid black;
+    height:100px;
+    width:200px;
+    padding:20px;
+    margin: 20px;
+}
+p{
+    font-family: 'Segoe UI';
+    background-color: palevioletred;
+    border:3px solid black;
+    height:100px;
+    width:200px;
+    padding:20px;
+    margin: 20px;
+}

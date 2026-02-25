@@ -1,0 +1,37 @@
+div{
+    font-family: Arial;
+    height: 150px;
+    width: 500px;
+    background-color:pink ;
+    border-width:5px; 
+    border-style:solid ;
+    border-color:black ;
+    /* border-top:10px dashed yellow;*/
+    border-radius:15px; 
+    /* border-radius:50%; */
+    /* border-top-right-radius:100px ; */
+    padding:20px;
+    /* padding-left:20px;
+    padding-top:20px; */
+    margin:10px 20px 30px 40px;}                    
+    
+h1{   
+    border-width:2px;
+    border-style:solid;
+    border-color:purple;
+    margin:0px;}
+
+button{
+    background-color: aqua;color:black;
+    border:blueviolet solid 5px ;
+    border-radius:30px;
+    
+    /* padding-left:52px;
+    padding-right:52px; */
+
+    /* padding:30px; */
+    /* padding: 10px 5px; */
+    /* padding:20px 3px 20px; */
+    padding:10px 20px 30px 40px;
+    margin:10px 20px 30px 40px;}
+    

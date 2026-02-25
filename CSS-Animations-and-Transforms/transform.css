@@ -1,0 +1,35 @@
+section{
+    margin-top:100px;
+}
+div{
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    background-color: #7aa874;
+    border: 2px solid black;
+    margin: 10px auto;
+}
+div:nth-of-type(2n){
+    background-color: #f7db6a;
+}
+div:nth-of-type(3n){
+    background-color: #ebb02d;
+}
+#one{
+    transform: rotate(-45deg);
+}
+#two{
+    transform: scale(0.7);
+}
+#three{
+    transform: translateX(-200px);
+}
+#four{
+    transform: skew(60deg);
+}
+#five{
+    transform: rotate(20deg) translate(100px) skew(10deg) scale(0.7);
+}
+#six{
+    box-shadow:  20px 11px 10px red;
+}
